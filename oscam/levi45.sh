@@ -12,7 +12,7 @@
 
 PACKAGE_DIR='cam-emu/main/oscam'
 
-MY_IPK="enigma2-plugin-softcams-oscam-emu-pcsc-levi45_12081-803_all.ipk"
+MY_IPK="enigma2-plugin-softcams-oscam-emu-pcsc-levi45_12082-803_all.ipk"
 MY_DEB="enigma2-plugin-softcams-oscam-osdreambox_11.726.deb"
 
 ########################################################################################################################
@@ -34,7 +34,7 @@ echo ''
 echo '************************************************************'
 echo '**                         STARTED                        **'
 echo '************************************************************'
-echo "**                 Uploaded by: Biko_73                   **"
+echo "**                 Uploaded by: anow                      **"
 echo "**  https://www.tunisia-sat.com/forums/threads/3539021/   **"
 echo "************************************************************"
 echo ''
