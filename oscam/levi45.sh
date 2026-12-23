@@ -12,7 +12,7 @@
 
 PACKAGE_DIR='cam-emu/main/oscam'
 
-MY_IPK="enigma2-plugin-softcams-oscam-emu-pcsc-levi45_12082-803_all.ipk"
+MY_IPK="enigma2-plugin-softcams-oscam-emu-pcsc-levi45_12086-803_all.ipk"
 MY_DEB="enigma2-plugin-softcams-oscam-osdreambox_11.726.deb"
 
 ########################################################################################################################
